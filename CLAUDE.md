@@ -15,6 +15,7 @@ This is a monorepo of independent projects:
 | `AeroSense/` | React Native app | TypeScript, React Native 0.85, bootstrapped with RN CLI |
 | `Video/` | Video editing | Instagram Reels workflow (ffmpeg + markdown storyboards), see `Video/CLAUDE.md`. Media gitignored. |
 | `claude-garmin/` | Python project | Garmin Connect MCP server + a standalone marathon training dashboard (`dashboard.py`). Own git repo (github.com/Jack-Abyss/claude-garmin), gitignored here. |
+| `Open-Higgsflield/` | Vite web app | Clone of open-higgsfield-ai (AI image/video studio via Muapi.ai API). `npm run dev` → localhost:5173. Own git repo, gitignored here. |
 
 ## Browser projects (HTML files)
 
