@@ -8,6 +8,7 @@ and we plan everything in markdown first. Later this may connect to another edit
 ```
 Video/
 ├── inbox/                 # Drop raws here (AirDrop / copy). Claude sorts them into a project.
+├── wissen/                # Knowledge library (German): themes, sources, finding a direction
 ├── references/            # Reel library: reference clips + references.md (what we like about each)
 ├── style-guide.md         # Our house look: format, captions, pacing, colour, music rules
 ├── templates/
@@ -33,7 +34,10 @@ Only `.md` files and scripts go in git. All media is gitignored (see `.gitignore
    - extracting frames / contact sheets (`ffmpeg ... fps=1` tiled) into `work/` and viewing them as images
    - transcribing speech (Whisper, once installed) for talking-head clips
    - Claude writes findings to `log.md` (clip → content, best moments with timecodes).
-3. **Storyboard** — we write `storyboard.md` together from `templates/storyboard.md`
+   If Manuel is unsure where the video should go, follow `wissen/richtung.md`: propose three
+   clearly different directions with a recommendation before any storyboard.
+3. **Storyboard** — check `wissen/index.md` and the relevant themes first. They are extra
+   inspiration on top of Claude's general knowledge, not stronger than it. Then we write `storyboard.md` together from `templates/storyboard.md`
    (Manuel can text the plan in chat; Claude formats it). Agree before cutting.
 4. **Rough cut** — Claude cuts per the storyboard's cut list with ffmpeg, renders a low-res preview
    to `exports/` (`*_preview.mp4`), and sends it. Manuel gives notes by timecode ("at 0:04 cut earlier").
@@ -67,6 +71,13 @@ Only `.md` files and scripts go in git. All media is gitignored (see `.gitignore
 - **Wispr Flow** — Manuel's dictation app (voice → typed text). Used to talk storyboards into chat;
   it does not transcribe video files.
 - Later: a DaVinci Resolve MCP server if we move editing into Resolve.
+
+## Knowledge library (`wissen/`)
+
+When Manuel shares a link or note (or fills `wissen/eingang.md`): for videos use the `watch-video`
+skill, write a short note in `wissen/quellen/` (own words, 1–3 takeaways) and add them to the
+matching theme, tagged [gehört]. After a reel is posted, record what worked as [getestet].
+Keep it lean: merge duplicates rather than piling up entries.
 
 ## Reference reels
 
