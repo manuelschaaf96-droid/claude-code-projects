@@ -1,7 +1,8 @@
 # Silvester-Einladung
 
 - **Date:** 2026-12-06
-- **Status:** storyboard (detaillierter Entwurf, wartet auf Manuels Angaben)
+- **Status:** storyboard (Stimmung und Auftritt geklärt, Uhrzeit/Ort offen)
+- **Entscheidungen:** Manuel ist selbst im Bild; Stimmung locker mit Humor
 - **Goal / one-liner:** Freunde wissen nach ca. 22 s, dass bei uns Silvester gefeiert wird (Datum, Uhrzeit, Ort), und haben dabei gelacht. Zugleich Übungsprojekt.
 - **Target length:** 20–25 s
 - **Verbreitung:** Upload in eine neue WhatsApp-Gruppe (hochkant, klein halten). Info steht zusätzlich als Text in der Gruppe.
@@ -114,12 +115,19 @@ Schnittlänge im Schnitt: ca. 2,5–3 s pro Szene, ruhig. Das Schlussbild darf l
 4. Schlussbild (7) zuletzt, 8 s aufnehmen
 5. Jede Szene 3 Takes, Dateien in `inbox/` ablegen
 
+## Humor-Hinweise (da du im Bild bist)
+
+- Spiele es **trocken und ernst**: Je ernster du das „Problem“ nimmst, desto lustiger ist es. Nicht in die Kamera lachen, bevor Szene 6 kommt.
+- Kleine Übertreibungen: schwerer Seufzer in 1, lange Pause vor dem Kühlschrank-Blick in 3, in 4 stellst du das Glas ab wie ein Denkmal.
+- **Pointe:** Das Wort „Gäste.“ mit Pause davor und leichtem Lächeln. Wer dich kennt, hört den Witz sofort.
+- Zusätzliche Zeile in Szene 7 als Gag möglich, z. B. „Bring was zu trinken mit, ich habe nur ein Glas.“
+- Der Gag darf nicht länger sein als die Info: erst lachen, dann die Zeit und den Ort lesen.
+
 ## Offen (bitte klären)
 
 - Uhrzeit, Ort/Adresse, Zusagefrist
-- Selbst im Bild? Sonst Szenen 1, 5, 6 durch Hände und Schrift ersetzen
-- Stimmung: locker mit Humor (Vorschlag) oder eher edel?
-- Gibt es etwas Besonderes (Motto, Dresscode, Essen, Feuerwerk)? Das kann in Szene 7 als Zusatzzeile.
+- Besonderes (Motto, Dresscode, Essen, Feuerwerk)? Kann als Zusatzzeile in Szene 7.
+- Hast du das Handy-Stativ oder lehnst du es an? (Wichtig für Szenen 1, 5, 6.)
 
 ## Feedback log
 
