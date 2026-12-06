@@ -33,6 +33,9 @@ Only `.md` files and scripts go in git. All media is gitignored (see `.gitignore
 2. **Look** — Claude can't watch video, so it "sees" footage by:
    - extracting frames / contact sheets (`ffmpeg ... fps=1` tiled) into `work/` and viewing them as images
    - transcribing speech (Whisper, once installed) for talking-head clips
+   - measuring the soundtrack with `python3 -I tools/audio_analyse.py <file>` (loudness per second,
+     silence, abrupt music stops, brightness, rough BPM; ffmpeg + Python stdlib only). Claude cannot
+     *hear* music: report these as measurements, not as judgement of the song or its mood
    - Claude writes findings to `log.md` (clip → content, best moments with timecodes).
    If Manuel is unsure where the video should go, follow `wissen/richtung.md`: propose three
    clearly different directions with a recommendation before any storyboard.
