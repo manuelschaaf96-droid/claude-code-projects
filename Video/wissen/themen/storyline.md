@@ -12,3 +12,5 @@
 - **[gehört]** Service-Reel: Versprechen mit Zahl, pro Punkt ein Satz zur Besonderheit, Praktisches (Zeiten, Adresse) in die Caption, am Ende Aufruf zum Kommentieren. Funktioniert ohne Spannungsbogen, solange es konkret nützlich ist. ([Quelle](../quellen/reel-kasselkultur-geschenktipps.md))
 - **[gehört]** "Tag im Leben" in 14 s als reine Vorwärtsbewegung, die Caption macht daraus eine Pointe ("es ist nichts passiert, und genau deshalb war es perfekt"). ([Quelle](../quellen/reel-joshdiaz-perfect-day.md))
 - **[gehört]** Serie mit öffentlichem Ziel: "Tag 1 von X", jede Folge ein Schritt, Ausgang offen. Siehe [personal-brand](personal-brand.md). ([Quelle](../quellen/youtube-ronny-mitchell-personal-brand.md))
+- **[gehört]** In den Moment hineinzoomen statt zusammenfassen: Ort nennen (ohne Details), Handlungen (Verben), rohe Gedanken, Gefühle am Körper zeigen, Dialog in den genauen Worten (kurz, knackig). ([Quelle](../quellen/youtube-storytelling-fuenf-techniken.md))
+- **[gehört]** Pointe über direkte Rede: der entscheidende Satz einer anderen Person (oder von dir) trägt die Wendung. ([Quelle](../quellen/youtube-storytelling-fuenf-techniken.md))

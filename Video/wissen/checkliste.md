@@ -15,6 +15,8 @@ Vor dem Storyboard kurz durchgehen. Eine Zeile Antwort pro Punkt genügt.
 - [ ] Zeigen statt erzählen: Wo ersetzen wir Text oder Erklärung durch Bild?
 - [ ] Botschaft, falls vorhanden: direkt nach dem Höhepunkt
 
+- [ ] Zoom in den Moment: Ort, Handlung, Gedanke, Gefühl am Körper, Dialog; nichts nur zusammengefasst?
+
 ## Kürzen
 - [ ] Streichen-Test: Funktioniert das Video ohne diese Szene? Dann raus.
 - [ ] Nichts doppelt gesagt oder gezeigt
