@@ -9,3 +9,4 @@
 - **[gehört]** Unbeliebte Meinung mit Augenzwinkern als erster Satz ("Ich will kein Arsch sein, aber ..."), dazu ein auffälliges Bild (Draufsicht, Figur liegt zwischen Schuhen). ([Quelle](../quellen/reel-cinemagravy-shoes-off.md))
 - **[gehört]** Listen-Hook mit Zahl und Nutzen: "Diese drei Orte solltet ihr euch merken, wenn ihr ... sucht." Zeitnah ("dieses Wochenende") und saisonal (Weihnachtsgeschenke). ([Quelle](../quellen/reel-kasselkultur-geschenktipps.md))
 - **[gehört]** Titel im ersten Bild (dicke gelbe Schrift "THE PERFECT DAY") plus Blick in die Kamera mit Fischauge. ([Quelle](../quellen/reel-joshdiaz-perfect-day.md))
+- **[gehört]** Anfang eines Langvideos: Versprechen bestätigen, Grund zum Zuhören, Wohin es führt. Details in [youtube-strategie](youtube-strategie.md). ([Quelle](../quellen/youtube-jake-trinder-kanalstrategie.md))

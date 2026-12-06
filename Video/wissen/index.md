@@ -12,6 +12,7 @@ was hier steht, ergänzt es um das, was Manuel gesehen, gelesen und selbst getes
 | [themen/einstellungen.md](themen/einstellungen.md) | Kamera, Blickwinkel, Bildaufbau |
 | [themen/schnitt.md](themen/schnitt.md) | Rhythmus und Schnitt |
 | [themen/ton-musik.md](themen/ton-musik.md) | Musik, Sounds, Stimme |
+| [themen/youtube-strategie.md](themen/youtube-strategie.md) | Langfristig: YouTube-Kanal, Themen, Titel/Thumbnail |
 | [checkliste.md](checkliste.md) | Kurzcheck vor jedem Storyboard |
 | [quellen/](quellen/) | Eine Notiz pro Video oder Artikel (Vorlage: `_vorlage.md`) |
 

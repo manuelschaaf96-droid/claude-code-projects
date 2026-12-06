@@ -26,4 +26,9 @@ Vor dem Storyboard kurz durchgehen. Eine Zeile Antwort pro Punkt genügt.
 - [ ] Reichen Einstieg, ehrliche Reaktion und Abschluss? Sonst nachdrehen.
 - [ ] Originalton oder Soundeffekt als Trittstein eingeplant?
 
+## Langvideo (YouTube)
+- [ ] Gibt es Belege, dass Zuschauer genau dieses Thema anschauen?
+- [ ] Versprechen aus Titel und Thumbnail im Video eingelöst und übertroffen?
+- [ ] Passt das Video zum Publikum des Kanals (ein Kanal, eine Kampagne)?
+
 Neue Punkte hier ergänzen, wenn etwas Eigenes sich bewährt hat.
