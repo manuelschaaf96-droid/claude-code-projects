@@ -1,103 +1,102 @@
 # Silvester-Einladung
 
 - **Date:** 2026-12-06
-- **Status:** storyboard (Stimmung und Auftritt geklärt, Uhrzeit/Ort offen)
-- **Entscheidungen:** Manuel ist selbst im Bild; Stimmung locker mit Humor
-- **Goal / one-liner:** Freunde wissen nach ca. 22 s, dass bei uns Silvester gefeiert wird (Datum, Uhrzeit, Ort), und haben dabei gelacht. Zugleich Übungsprojekt.
-- **Target length:** 20–25 s
-- **Verbreitung:** Upload in eine neue WhatsApp-Gruppe (hochkant, klein halten). Info steht zusätzlich als Text in der Gruppe.
-- **References:** [Josh Diaz "Perfect Day"](../../wissen/quellen/reel-joshdiaz-perfect-day.md) (ein Objekt pro Schnitt), [Maike Lea Valencia](../../wissen/quellen/reel-maike-lea-valencia-vorabend.md) (offener Ausgang, Pointe am Ende), [Cinemagravy](../../wissen/quellen/reel-cinemagravy-shoes-off.md) (Alltagsdilemma, Pointe im letzten Satz)
-- **Angaben:** 18:30 Uhr, Goethestraße 16; Zusagefrist noch offen (`[ZUSAGE BIS]`)
+- **Status:** storyboard v2 (Reihenfolge und Schluss von Manuel angepasst)
+- **Entscheidungen:** Manuel ist selbst im Bild; locker mit Humor; Handy wird angelehnt; Versand in WhatsApp-Gruppe
+- **Goal / one-liner:** Freunde wissen nach ca. 24 s, dass bei uns Silvester gefeiert wird (Datum, Uhrzeit, Ort), und haben dabei gelacht. Zugleich Übungsprojekt.
+- **Target length:** ca. 24 s
+- **Angaben:** 31.12., 18:30 Uhr, Goethestraße 16; Zusagefrist noch offen (`[ZUSAGE BIS]`)
+- **References:** [Josh Diaz "Perfect Day"](../../wissen/quellen/reel-joshdiaz-perfect-day.md) (ein Objekt pro Schnitt), [Maike Lea Valencia](../../wissen/quellen/reel-maike-lea-valencia-vorabend.md) (offener Ausgang, Pointe am Ende), [Cinemagravy](../../wissen/quellen/reel-cinemagravy-shoes-off.md) (Alltagsdilemma, Pointe zum Schluss), Casey Neistat (handgeschriebene Schrift auf Papier, Schlussbild)
 
 ## Idee in einem Satz
 
-Du tust so, als hättest du „noch nichts für Silvester“, zählst, was fehlt, und die Lösung sind die Gäste. Die Pointe ist die Einladung selbst.
+Du sagst gleich am Anfang „Etwas fehlt.“, gehst Stück für Stück durch, was fehlt (Musik, Essen, Gläser, Getränke), und die Antwort ist „Gäste.“. Die Einladung schreibst du dann von Hand auf einen Papierblock.
 
 ## Dramaturgie (3 Teile)
 
-1. **Problem (0–3 s):** „Silvester, nichts geplant.“ Offene Frage, Zuschauer will wissen, wie es weitergeht.
-2. **Beweis-Kette (3–14 s):** Vier kleine Mini-Aktionen, jede zeigt, dass etwas fehlt. Jede ist ein eigener Schritt (Trittstein) und steigert das Problem.
-3. **Lösung und Pointe (14–22 s):** „Gäste“, dann Schlussbild mit allen Infos. Der Gag und die Info sind im selben Bild.
+1. **Problem (0–2,5 s):** „Etwas fehlt.“ Offene Frage: Was fehlt?
+2. **Suche (2,5–14,5 s):** Vier kleine Schritte (Spotify, Kühlschrank, Glas, Flaschen), jeder zeigt: Es ist noch nicht fertig. Am Ende die Frage noch einmal: „Etwas fehlt doch?“
+3. **Lösung und Einladung (14,5–24 s):** „Gäste.“ in der Nahaufnahme, dann die Info per Hand auf den Block geschrieben.
 
 ## Look und Regeln für alle Szenen
 
-- **Format:** 9:16 hochkant, Handy angelehnt (z. B. an Bücher oder Glas; Wackeln vermeiden, Kamera vorher mit Taste/Timer starten), 4K oder 1080p, 30 fps.
+- **Format:** 9:16 hochkant, Handy angelehnt (z. B. an Bücher oder ein Glas; Wackeln vermeiden, Aufnahme per Timer oder Taste starten).
 - **Licht:** Tageslicht seitlich vom Fenster oder warme Lampe. Kein Deckenlicht von oben, kein Mischlicht.
-- **Farbwelt:** warm und gemütlich; Silvester-Akzente (Gold/Silber) nur sparsam, z. B. ein Glas, eine Lichterkette.
-- **Schnitt:** ruhig, harte Schnitte, keine Effekte. Pro Szene ein Objekt und eine Aktion.
-- **Text im Bild:** große, fette Schrift, max. 5 Wörter pro Einblendung, in der Mitte, innerhalb der Safe Zone (nicht ganz oben, nicht ganz unten, nicht rechts am Rand). Gelbes Schlüsselwort auf weißer Schrift mit schwarzer Kontur (wie im Style-Guide).
-- **Ton:** Satz am Anfang und „Gäste.“ gesprochen, dazwischen kleine Geräusche (Skip-Klick, Kühlschrank, Glas). Musik nur sehr leise, falls überhaupt.
+- **Farbwelt:** warm und gemütlich; Silvester-Akzente (Gold/Silber) nur sparsam, z. B. Lichterkette, Glas.
+- **Schnitt:** ruhig, harte Schnitte, keine Effekte. Pro Szene ein Objekt, eine Aktion.
+- **Text im Bild:** nur in Szene 1 (Datum). Die Info am Schluss ist **handgeschrieben**, keine Einblendung.
+- **Ton:** zwei gesprochene Sätze plus „Gäste.“, dazwischen Geräusche (Skip-Tick, Kühlschrank, Glas). Musik nur sehr leise, falls überhaupt.
 
 ## Shot list (detailliert)
 
 ### Szene 1 — Hook (0:00–0:02,5)
-- **Einstellung:** Nah (Gesicht und Schultern), Handy auf Augenhöhe, leicht schräg gestellt für etwas Spannung.
-- **Hintergrund:** ruhig, am besten Wohnzimmer mit einer Lichterkette im Hintergrund.
-- **Aktion:** Du schaust direkt in die Linse, ernst und leicht ratlos. Nach 1 s ein kleines Seufzen.
-- **Gesprochen:** „Silvester. Ich hab noch nichts geplant.“
-- **Text:** „SILVESTER 31.12.“ ab dem ersten Bild, bleibt 2,5 s.
-- **Dreh-Tipp:** Erst die Kamera starten, 2 s warten, dann sprechen. Satz 3× aufnehmen, ohne dich zu verhaspeln; Pause am Ende halten.
+- **Einstellung:** Nah (Gesicht und Schultern), Handy auf Augenhöhe, ruhiger Hintergrund (Lichterkette hinten).
+- **Aktion:** Du schaust direkt in die Linse, ernst, leicht ratlos. Kleine Pause, dann der Satz.
+- **Gesprochen:** „Etwas fehlt.“
+- **Text:** „31.12.“ groß, erscheint im ersten Bild und bleibt 2,5 s (weiß mit schwarzer Kontur, mittig, Safe Zone beachten).
+- **Dreh-Tipp:** Kamera starten, 2 s warten, dann sprechen. Satz 3× aufnehmen, Pause am Ende halten.
 
-### Szene 2 — Playlist (0:02,5–0:05,5)
-- **Einstellung:** Draufsicht auf Handy in deiner Hand, Daumen im Bild.
-- **Aktion:** Du scrollst durch eine Playlist, tippst auf Skip, Skip, Skip, jeder Skip ist ein kurzer Ruck.
-- **Ton:** „Tick“ pro Skip (Originalton oder Soundeffekt).
-- **Text:** keiner (nur das Handy-Display ist der Text).
-- **Dreh-Tipp:** Display-Helligkeit hoch, Bildschirmaufnahme geht auch. Nimm dafür besser einen Clip „von oben“ mit dem Handy in der Hand.
+### Szene 2 — Spotify (0:02,5–0:05,5)
+- **Einstellung:** Draufsicht auf dein Handy in der Hand, Daumen im Bild (oder Bildschirmaufnahme, wenn es einfacher geht).
+- **Aktion:** Du öffnest eine Playlist und tippst Skip, Skip, Skip, jeweils mit kleiner Pause. Zeigt: Die richtige Musik ist nicht gefunden.
+- **Ton:** Skip-Geräusch pro Tipp (Originalton oder Effekt).
+- **Dreh-Tipp:** Display-Helligkeit hoch, Benachrichtigungen aus. Eine Aufnahme im „Fliegend-Modus“ ohne Anrufe.
 
 ### Szene 3 — Kühlschrank (0:05,5–0:08,5)
-- **Einstellung:** Halbnah, du öffnest den Kühlschrank, Kamera sieht hinein. Das Kühlschranklicht bildet die Lichtquelle.
+- **Einstellung:** Halbnah, du öffnest den Kühlschrank, Kamera sieht hinein.
 - **Aktion:** Tür auf, drin: eine Tube Senf, ein Joghurt, sonst nichts. Du schaust hinein, dann kurz in die Kamera.
-- **Ton:** Brummen und Öffnungsgeräusch.
+- **Ton:** Brummen, Tür.
 - **Dreh-Tipp:** Vorher auf Absicht „leer“ räumen. Ein Gegenstand zum Staunen reicht.
 
-### Szene 4 — Ein Glas (0:08,5–0:11,5)
-- **Einstellung:** Nah, Tisch von schräg oben, ein einziges Glas in der Mitte.
-- **Aktion:** Du stellst das Glas ab. Es klirrt leise. Stille.
+### Szene 4 — Glas abstellen (0:08,5–0:11,5)
+- **Einstellung:** Nah, Tisch von schräg oben, sonst nichts auf dem Tisch.
+- **Aktion:** Du stellst ein einziges Glas ab. Es klirrt leise. Stille.
 - **Ton:** Glas-Klang, danach kurze Pause.
-- **Dreh-Tipp:** Hintergrund leer lassen, damit „eins“ sichtbar wird. Aufnahme 3× mit unterschiedlichem Abstellen.
+- **Dreh-Tipp:** Hintergrund leer lassen, damit „eins“ sichtbar wird. 3× aufnehmen, unterschiedlich abstellen.
 
-### Szene 5 — Sekt und Frage (0:11,5–0:14,5)
-- **Einstellung:** Halbnah, du hältst eine Flasche Sekt hoch und siehst sie zweifelnd an.
-- **Aktion:** Du schüttelst leicht den Kopf, siehst in die Kamera.
-- **Text:** „WAS FEHLT?“ (Schlüsselwort „FEHLT“ in Gelb), steht, bis die Szene endet.
-- **Ton:** kurze Musikpause oder Stille für die Frage.
+### Szene 5 — Flaschen und Frage (0:11,5–0:14,5)
+- **Einstellung:** Halbnah, du stehst vor ein paar Flaschen (z. B. Sekt, Saft, Wasser) auf dem Tisch oder Regal.
+- **Aktion:** Du betrachtest sie nachdenklich, nimmst eine hoch, stellst sie wieder zurück. Dann Blick in die Kamera.
+- **Gesprochen:** „Etwas fehlt doch?“ (mit Fragezeichen am Ende, leicht gehoben)
+- **Ton:** kurze Pause danach, vor „Gäste.“
 - **Dreh-Tipp:** Eine Sekunde länger halten als nötig, du kürzt beim Schnitt.
 
-### Szene 6 — Lösung (0:14,5–0:16,5)
-- **Einstellung:** Nah wie in Szene 1 (gleiche Position, gleiches Licht), damit es wie eine Antwort wirkt.
-- **Aktion:** Du hebst die Augenbrauen, lächelst, Blick in die Kamera.
-- **Gesprochen:** „Gäste.“ (ein Wort, mit Pause davor)
-- **Ton:** Kurzer Effekt (z. B. Whoosh oder ein leises „Ding“), falls gewünscht.
+### Szene 6 — Nahaufnahme „Gäste.“ (0:14,5–0:16,5)
+- **Einstellung:** Sehr nah, Gesicht wie in Szene 1 (gleiche Position, gleiches Licht), damit es wie die Antwort wirkt.
+- **Aktion:** Pause, Augenbrauen hoch, leichtes Lächeln, Blick in die Kamera.
+- **Gesprochen:** „Gäste.“ (ein Wort)
+- **Ton:** optional kurzer Akzent (leises „Ding“ oder Whoosh).
 - **Dreh-Tipp:** Direkt nach Szene 1 filmen, damit Licht und Haare identisch sind.
 
-### Szene 7 — Schlussbild (0:16,5–0:22)
-- **Einstellung:** Weit (Wohnzimmer oder Tisch mit Lichterkette), oder du und Freunde, wenn jemand da ist.
-- **Aktion:** Kamera fest, du trittst ins Bild, hebst das Glas in Richtung Kamera (Prost).
-- **Text (erscheint nach 1 s, bleibt bis Ende, mind. 3 s lesbar):**
-  - Zeile 1: **DU! 31.12.**
-  - Zeile 2: ab 18:30 Uhr
-  - Zeile 3: bei Goethestraße 16
-- **Ton:** Glasklang, leises Lachen oder Musik-Akzent.
-- **Dreh-Tipp:** 8 Sekunden aufnehmen, damit Platz zum Schneiden bleibt. Text liegt auf ruhigem Hintergrund (keine hellen Lichter hinter der Schrift).
+### Szene 7 — Papierblock (0:16,5–0:24)
+- **Stil:** wie im Casey-Neistat-Video: Info wird von Hand auf Papier geschrieben, die Schrift ist das Schlussbild.
+- **Einstellung:** Block (A4 oder A5) senkrecht an Wand, Buch oder Regal gelehnt, Handy frontal davor, Block füllt das Bild. Deine Hand mit dickem schwarzem Filzstift schreibt ins Bild.
+- **Text, Zeile für Zeile (Großbuchstaben, dick):**
+  1. **DU!**
+  2. **31.12.**
+  3. **18:30 UHR**
+  4. **GOETHESTRASSE 16**
+- **Ablauf:** Jede Zeile eigener kurzer Take (ca. 1,5–2 s, Schreiben in Echtzeit, im Schnitt auf 2× beschleunigt) oder alles in einem Take, am Ende alle vier Zeilen 2 s stehen lassen.
+- **Ton:** Stiftgeräusch, ein kleiner Akzent beim Schlusspunkt.
+- **Dreh-Tipp:** Vorher mit Bleistift ganz leicht vorzeichnen (wird nicht gesehen), damit Zeilenabstand und Größe stimmen. Fehler vermeiden: eine Zeile pro Seite, wenn sie nicht passt. 8 s aufnehmen.
 
 ## Übergänge und Timing
 
 | Von → Nach | Art | Hinweis |
 |---|---|---|
-| 1 → 2 | harter Schnitt | Schnitt direkt nach dem Seufzer |
-| 2 → 3 | harter Schnitt | Geräusch-Brücke: Skip-Ton läuft bis in die Kühlschrank-Szene hinein |
+| 1 → 2 | harter Schnitt | direkt nach „Etwas fehlt.“ |
+| 2 → 3 | harter Schnitt | Skip-Ton läuft ein Stück in die Kühlschrank-Szene hinein |
 | 3 → 4 | harter Schnitt | auf die Bewegung schneiden |
 | 4 → 5 | harter Schnitt | nach dem Klirren |
 | 5 → 6 | harter Schnitt | Pause vor „Gäste.“ |
-| 6 → 7 | harter Schnitt | Schnitt auf das Lächeln |
+| 6 → 7 | harter Schnitt | direkt nach dem Lächeln, Papier ist die Antwort |
 
-Schnittlänge im Schnitt: ca. 2,5–3 s pro Szene, ruhig. Das Schlussbild darf länger stehen.
+Schnittlänge: ca. 3 s pro Szene, ruhig. Das Schlussbild darf länger stehen.
 
 ## Audio
 
-- Gesprochen: Szene 1 und 6, direkt am Handy, nah am Mund, ruhige Umgebung (Fenster zu, Geräte aus).
-- Geräusche: Skip-Tick, Kühlschrank, Glas, kurzes „Ding“ bei „Gäste“.
+- Gesprochen: Szene 1, 5 und 6, direkt am Handy, nah am Mund, ruhige Umgebung (Fenster zu, Geräte aus).
+- Geräusche: Skip-Tick, Kühlschrank, Glas, Stift auf Papier.
 - Musik: optional, leise, ohne Gesang. Erst im Schlussbild mit einem kleinen Akzent.
 - Lautstärke Endmix: ca. -14 LUFS.
 
@@ -110,23 +109,23 @@ Schnittlänge im Schnitt: ca. 2,5–3 s pro Szene, ruhig. Das Schlussbild darf l
 ## Drehplan (ca. 60–90 Minuten)
 
 1. Wohnung aufräumen, Lichterkette an, Tageslicht nutzen
-2. Objekt-Szenen zuerst: 2 (Handy), 3 (Kühlschrank), 4 (Glas)
-3. Szenen mit dir: 5 (Sekt), dann 1 und 6 direkt nacheinander (gleiches Licht)
-4. Schlussbild (7) zuletzt, 8 s aufnehmen
+2. Objekt-Szenen zuerst: 2 (Spotify), 3 (Kühlschrank), 4 (Glas)
+3. Szene 5 (Flaschen), dann 1 und 6 direkt nacheinander (gleiches Licht)
+4. Szene 7 zuletzt: Block aufstellen, Zeilen schreiben, 8 s aufnehmen
 5. Jede Szene 3 Takes, Dateien in `inbox/` ablegen
 
-## Humor-Hinweise (da du im Bild bist)
+## Humor-Hinweise
 
 - Spiele es **trocken und ernst**: Je ernster du das „Problem“ nimmst, desto lustiger ist es. Nicht in die Kamera lachen, bevor Szene 6 kommt.
-- Kleine Übertreibungen: schwerer Seufzer in 1, lange Pause vor dem Kühlschrank-Blick in 3, in 4 stellst du das Glas ab wie ein Denkmal.
-- **Pointe:** Das Wort „Gäste.“ mit Pause davor und leichtem Lächeln. Wer dich kennt, hört den Witz sofort.
-- Zusätzliche Zeile in Szene 7 als Gag möglich, z. B. „Bring was zu trinken mit, ich habe nur ein Glas.“
-- Der Gag darf nicht länger sein als die Info: erst lachen, dann die Zeit und den Ort lesen.
+- Kleine Übertreibungen: schwerer Blick beim Skippen, lange Pause im Kühlschrank-Blick, das Glas wie ein Denkmal abstellen.
+- **Pointe:** „Gäste.“ mit Pause davor und leichtem Lächeln.
+- Zusatzzeile unter dem Block als Gag möglich, z. B. „Bring was zu trinken mit, ich habe nur ein Glas.“
+- Erst lachen, dann Zeit und Ort lesen: Der Gag darf nicht länger sein als die Info.
 
 ## Offen (bitte klären)
 
 - Zusagefrist
-- Besonderes (Motto, Dresscode, Essen, Feuerwerk)? Kann als Zusatzzeile in Szene 7.
+- Zusatzzeile als Gag unter dem Block (ja/nein)?
 
 ## Feedback log
 

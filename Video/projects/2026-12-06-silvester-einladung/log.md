@@ -2,12 +2,12 @@
 
 Noch kein Material. Aufnahmeliste (hochkant, 3 Takes pro Szene):
 
-- [ ] 1 Hook: du nah, ein Satz
-- [ ] 2 Playlist auf dem Handy, von oben
+- [ ] 2 Spotify: Skip, Skip, Skip (Handy von oben)
 - [ ] 3 Leerer Kühlschrank
-- [ ] 4 Ein Glas auf dem Tisch
-- [ ] 5 Sektflasche, zweifelnder Blick
-- [ ] 6 Du nah: "Gäste."
-- [ ] 7 Schlussbild (Wohnung oder Freunde), 5 s halten
+- [ ] 4 Glas abstellen
+- [ ] 5 Flaschen anschauen: "Etwas fehlt doch?"
+- [ ] 1 Hook: du nah, "Etwas fehlt."
+- [ ] 6 Nahaufnahme: "Gäste." (direkt nach Szene 1)
+- [ ] 7 Papierblock, Zeile für Zeile: DU! / 31.12. / 18:30 UHR / GOETHESTRASSE 16 (8 s)
 
-Reihenfolge beim Dreh: erst alle Objekt-Shots, dann die Szenen mit dir, zuletzt Hook und Schluss.
+Reihenfolge beim Dreh: erst alle Objekt-Shots, dann Szene 5, dann 1 und 6 zusammen, zuletzt Szene 7.
