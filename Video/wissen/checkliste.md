@@ -5,7 +5,8 @@ Vor dem Storyboard kurz durchgehen. Eine Zeile Antwort pro Punkt genügt.
 ## Richtung und Einsatz
 - [ ] Ziel in einem Satz: Was passiert, was soll man fühlen? (Quelle: storytelling-amplify-views)
 - [ ] Einsatz: Was steht auf dem Spiel, wenn es nicht klappt? Ungewisser Ausgang vorhanden?
-- [ ] Wo wird die Spannung aufgelöst? (möglichst nahe am Ende)
+- [ ] Wo wird die Spannung aufgelöst? (möglichst nahe am Ende) Oder bewusst offen lassen und einen zweiten Teil ankündigen? (Quelle: reel-maike-lea-valencia-vorabend)
+- [ ] Pointe zum Schluss: Gibt es ein kleines, persönliches Detail, das zum Lachen oder Schmunzeln bringt?
 
 ## Ablauf
 - [ ] Trittsteine: Folgt jeder Schritt logisch auf den vorigen? Fehlen Wege, Ortswechsel, Vorbereitung?

@@ -4,7 +4,7 @@
 - **Von:** princessmaikelea, Werbung für Coros
 - **Gesehen am:** 2026-12-06
 - **Format:** 59 s, ca. 27 Schnitte (ca. 2 s pro Einstellung), Wort-für-Wort-Untertitel
-- **Was Manuel daran gefällt:** _offen_
+- **Was Manuel daran gefällt:** der offene Ausgang und die Pointe am Ende
 
 ## Erkenntnisse
 - Hook: Startnummer in der Hand, "morgen ist es soweit": ein Termin, an dem alles hängt.
