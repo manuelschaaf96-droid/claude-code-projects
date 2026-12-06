@@ -3,7 +3,7 @@
 - **Link:** https://www.instagram.com/reel/DffH6GXMbQm/
 - **Von:** cinemagravy (Michael Greenwood), 39 s, 540x960, 24 fps, 9 Szenen
 - **Gesehen am:** 2026-12-06
-- **Was Manuel daran gefällt:** _offen_
+- **Was Manuel daran gefällt:** der ruhige Schnitt und die Pointe
 - **Nicht beurteilt:** Musik und Sounddesign (nur Sprache transkribiert)
 
 ## Erkenntnisse

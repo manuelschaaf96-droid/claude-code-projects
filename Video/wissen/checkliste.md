@@ -6,7 +6,7 @@ Vor dem Storyboard kurz durchgehen. Eine Zeile Antwort pro Punkt genügt.
 - [ ] Ziel in einem Satz: Was passiert, was soll man fühlen? (Quelle: storytelling-amplify-views)
 - [ ] Einsatz: Was steht auf dem Spiel, wenn es nicht klappt? Ungewisser Ausgang vorhanden?
 - [ ] Wo wird die Spannung aufgelöst? (möglichst nahe am Ende) Oder bewusst offen lassen und einen zweiten Teil ankündigen? (Quelle: reel-maike-lea-valencia-vorabend)
-- [ ] Pointe zum Schluss: Gibt es ein kleines, persönliches Detail, das zum Lachen oder Schmunzeln bringt?
+- [ ] Pointe zum Schluss: Gibt es ein kleines, persönliches Detail, das zum Lachen oder Schmunzeln bringt? Lässt sie sich im letzten Bild zeigen, nicht nur sagen? (Quelle: reel-cinemagravy-shoes-off)
 
 ## Ablauf
 - [ ] Trittsteine: Folgt jeder Schritt logisch auf den vorigen? Fehlen Wege, Ortswechsel, Vorbereitung?
@@ -18,6 +18,7 @@ Vor dem Storyboard kurz durchgehen. Eine Zeile Antwort pro Punkt genügt.
 ## Kürzen
 - [ ] Streichen-Test: Funktioniert das Video ohne diese Szene? Dann raus.
 - [ ] Nichts doppelt gesagt oder gezeigt
+- [ ] Ruhiger Rhythmus: Darf eine Szene länger stehen (ca. 4 s), wenn sie einen Gedanken trägt?
 - [ ] Zu jedem Satz ein passendes Bild (Karte, Detail, Zitat, Zahl)?
 
 ## Material
