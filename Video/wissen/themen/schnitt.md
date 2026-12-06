@@ -8,3 +8,4 @@
 - **[gehört]** Grafiken als eigene Ebene: kleine Sticker, handgezeichnete Pfeile, ein Retro-Fenster für eine Liste. ([Quelle](../quellen/reel-andrew-tattersall-learn-git.md))
 - **[gehört]** Hochwertig wirkt ein System: wenige Farben, zwei Schriften, Text in freien Bildbereichen, zu jedem Satz ein passendes Bild (Karte für Ort, Zeichnung für Technik, Zitatkarte für Aussage). ([Quelle](../quellen/reel-rillo-coros-satisfy.md))
 - **[gehört]** Ruhiger Rhythmus (ca. 4 s pro Szene), Wort-für-Wort-Text mit farbigen Schlüsselwörtern, immer an derselben Stelle. ([Quelle](../quellen/reel-cinemagravy-shoes-off.md))
+- **[gehört]** Wenige, lange Takes (3 Orte in 59 s) mit Einblendung von Name und Art bei jedem neuen Ort; sehr ruhiger Rhythmus. ([Quelle](../quellen/reel-kasselkultur-geschenktipps.md))

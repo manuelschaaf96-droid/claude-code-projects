@@ -6,3 +6,4 @@
 - **[Basis]** Pro Szene eine Einstellungsgröße: weit (wo?), mittel (wer?), nah (Detail oder Gefühl).
 - **[gehört]** Produkt auf hellem Untergrund: von oben (Flat Lay mit Schatten), von der Seite als Makro mit unscharfem Hintergrund, am Handgelenk. Dazu Klebezettel mit Jahreszahl auf Holztisch als Zeitmarke. ([Quelle](../quellen/reel-rillo-coros-satisfy.md))
 - **[gehört]** Look über Kostüm und Raum: 3–4 abgestimmte Farben, symmetrische Frontale, Draufsicht, tiefer Blickwinkel, Sonnenlicht durch Fenster. Pro Gedanke eine andere Position im selben Raum. ([Quelle](../quellen/reel-cinemagravy-shoes-off.md))
+- **[gehört]** Walk-and-talk: Person geht auf die Kamera zu oder bleibt im Bild, Kamera läuft rückwärts oder mit; Gegenlicht, wenig Schärfentiefe, Lichterketten als Bokeh. Zweite Person filmt, Mikro nah am Mund. ([Quelle](../quellen/reel-kasselkultur-geschenktipps.md))

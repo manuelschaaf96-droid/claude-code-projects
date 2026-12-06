@@ -9,3 +9,4 @@
 - **[gehört]** Zwei Fäden, die zusammenlaufen: zwei Ursprungsgeschichten im selben Jahr, der Zusammenlauf kommt erst spät. ([Quelle](../quellen/reel-rillo-coros-satisfy.md))
 - **[gehört]** Erwartung aufbauen ("auf dem Papier normal"), dann brechen ("aber ..."). ([Quelle](../quellen/reel-rillo-coros-satisfy.md))
 - **[gehört]** Comedy: ein Alltagsdilemma, jede Zeile eine kleine Eskalation, die Pointe kommt im letzten Satz. Innerer Monolog als Voice-over. ([Quelle](../quellen/reel-cinemagravy-shoes-off.md))
+- **[gehört]** Service-Reel: Versprechen mit Zahl, pro Punkt ein Satz zur Besonderheit, Praktisches (Zeiten, Adresse) in die Caption, am Ende Aufruf zum Kommentieren. Funktioniert ohne Spannungsbogen, solange es konkret nützlich ist. ([Quelle](../quellen/reel-kasselkultur-geschenktipps.md))
