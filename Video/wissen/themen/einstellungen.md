@@ -5,3 +5,4 @@
 - **[gehört]** Bildschirme lieber mit der Kamera filmen (Stimmung) und echte Bildschirmaufnahme nur für Details. ([Quelle](../quellen/reel-andrew-tattersall-learn-git.md))
 - **[Basis]** Pro Szene eine Einstellungsgröße: weit (wo?), mittel (wer?), nah (Detail oder Gefühl).
 - **[gehört]** Produkt auf hellem Untergrund: von oben (Flat Lay mit Schatten), von der Seite als Makro mit unscharfem Hintergrund, am Handgelenk. Dazu Klebezettel mit Jahreszahl auf Holztisch als Zeitmarke. ([Quelle](../quellen/reel-rillo-coros-satisfy.md))
+- **[gehört]** Look über Kostüm und Raum: 3–4 abgestimmte Farben, symmetrische Frontale, Draufsicht, tiefer Blickwinkel, Sonnenlicht durch Fenster. Pro Gedanke eine andere Position im selben Raum. ([Quelle](../quellen/reel-cinemagravy-shoes-off.md))

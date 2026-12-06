@@ -6,3 +6,4 @@
 - **[gehört]** Hook über einen Termin mit offenem Ausgang: Startnummer zeigen, "morgen ist es soweit". ([Quelle](../quellen/reel-maike-lea-valencia-vorabend.md))
 - **[gehört]** Gegenstand als Schild vor das Gesicht halten, mit Titel darauf, dann senken: Gesicht erscheint als erste Überraschung. Zeitrahmen im Versprechen ("in 1 Tag"). ([Quelle](../quellen/reel-andrew-tattersall-learn-git.md))
 - **[gehört]** Paradox als Hook: "erfolgreich und trotzdem fast nie entstanden", dann sofort "Let me explain". ([Quelle](../quellen/reel-rillo-coros-satisfy.md))
+- **[gehört]** Unbeliebte Meinung mit Augenzwinkern als erster Satz ("Ich will kein Arsch sein, aber ..."), dazu ein auffälliges Bild (Draufsicht, Figur liegt zwischen Schuhen). ([Quelle](../quellen/reel-cinemagravy-shoes-off.md))
