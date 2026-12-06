@@ -4,7 +4,7 @@
 - **Von:** cinemagravy (Michael Greenwood), 39 s, 540x960, 24 fps, 9 Szenen
 - **Gesehen am:** 2026-12-06
 - **Was Manuel daran gefällt:** der ruhige Schnitt und die Pointe
-- **Nicht beurteilt:** Musik und Sounddesign (nur Sprache transkribiert)
+- **Tonmessung (2026-12-06, tools/audio_analyse.py):** -14,3 LUFS, Dynamik 3,9 LU (größte Spanne der fünf), keine Stille, **kein harter Musikstopp**: Die Pointe kommt gesprochen, die letzten 2 s werden leiser (-29/-32 LUFS). Musik und Klang nicht beurteilt.
 
 ## Erkenntnisse
 - Eine Figur, ein Alltagsdilemma, innerer Monolog als Voice-over (Mund bleibt meist geschlossen, kein Lippensync nötig).

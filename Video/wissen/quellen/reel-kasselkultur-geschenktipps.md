@@ -4,7 +4,7 @@
 - **Von:** kasselkultur (Kamera @machma.machma, Moderation @steffi.homeier), 59 s, 540x960, 25 fps, 3 Szenen
 - **Gesehen am:** 2026-12-06
 - **Was Manuel daran gefällt:** _offen_
-- **Nicht beurteilt:** Musik und Sounddesign (nur Sprache transkribiert)
+- **Tonmessung (2026-12-06, tools/audio_analyse.py):** -14,5 LUFS, Dynamik 2,0 LU (die gleichmäßigste), keine Stille, kein Musikstopp. Sehr heller Klang (Schwerpunkt ca. 3060 Hz), passend zu Sprache im Freien. Musik und Klang nicht beurteilt.
 
 ## Erkenntnisse
 - Kein Spannungsbogen, sondern ein Service-Reel: Versprechen ("diese drei Orte"), drei Blöcke mit je einem Besonderheits-Satz, Abschluss mit Kommentar-Aufruf.

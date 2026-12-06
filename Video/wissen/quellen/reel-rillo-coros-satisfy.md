@@ -4,7 +4,7 @@
 - **Von:** itsrillo (Joe Cirillo), 2:06 min, 720x1280, 24 fps, ca. 60 Szenen
 - **Gesehen am:** 2026-12-06
 - **Was Manuel daran gefällt:** _offen_
-- **Nicht beurteilt:** Musik und Sounddesign (nur Sprache transkribiert)
+- **Tonmessung (2026-12-06, tools/audio_analyse.py):** -14,2 LUFS, Dynamik 3,5 LU, keine Stille, kein Musikstopp. Leiser Moment bei ca. 51 s (-23), lauter bei ca. 57 s (-11), sonst gleichmäßig. Musik und Klang nicht beurteilt.
 
 ## Erkenntnisse
 - Hook als Paradox: "Eine der am schnellsten wachsenden Uhrenmarken, die fast nie existiert hätte. Let me explain."
