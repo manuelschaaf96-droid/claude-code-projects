@@ -1,0 +1,24 @@
+# Checkliste fürs Planen
+
+Vor dem Storyboard kurz durchgehen. Eine Zeile Antwort pro Punkt genügt.
+
+## Richtung und Einsatz
+- [ ] Ziel in einem Satz: Was passiert, was soll man fühlen? (Quelle: storytelling-amplify-views)
+- [ ] Einsatz: Was steht auf dem Spiel, wenn es nicht klappt? Ungewisser Ausgang vorhanden?
+- [ ] Wo wird die Spannung aufgelöst? (möglichst nahe am Ende)
+
+## Ablauf
+- [ ] Trittsteine: Folgt jeder Schritt logisch auf den vorigen? Fehlen Wege, Ortswechsel, Vorbereitung?
+- [ ] Vorwärtsbewegung: Kommt in jeder Szene etwas Neues (Handlung, Gefühl, Problem)?
+- [ ] Zeigen statt erzählen: Wo ersetzen wir Text oder Erklärung durch Bild?
+- [ ] Botschaft, falls vorhanden: direkt nach dem Höhepunkt
+
+## Kürzen
+- [ ] Streichen-Test: Funktioniert das Video ohne diese Szene? Dann raus.
+- [ ] Nichts doppelt gesagt oder gezeigt
+
+## Material
+- [ ] Reichen Einstieg, ehrliche Reaktion und Abschluss? Sonst nachdrehen.
+- [ ] Originalton oder Soundeffekt als Trittstein eingeplant?
+
+Neue Punkte hier ergänzen, wenn etwas Eigenes sich bewährt hat.
