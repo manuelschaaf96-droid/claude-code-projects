@@ -4,3 +4,4 @@
 - **[Basis]** Tempo variieren: Eine ruhige Stelle macht den Höhepunkt stärker.
 - **[Basis]** In der Bewegung schneiden, damit der Übergang unauffällig bleibt.
 - **[gehört]** Eisberg: Funktioniert das Video ohne den Abschnitt, fliegt er raus. Zeigen statt erklären. ([Quelle](../quellen/youtube-storytelling-amplify-views.md))
+- **[gehört]** Alltags-Reel: ca. 2 s pro Einstellung, Wort-für-Wort-Text auf der Stimme, Perspektive wechselt ständig (Selfie, Spiegel, Uhr, von oben). ([Quelle](../quellen/reel-maike-lea-valencia-vorabend.md))
