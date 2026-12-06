@@ -9,6 +9,7 @@ was hier steht, ergänzt es um das, was Manuel gesehen, gelesen und selbst getes
 | [eingang.md](eingang.md) | Schnell reinwerfen: Link, Notiz, Gedanke |
 | [themen/hooks.md](themen/hooks.md) | Die ersten Sekunden |
 | [themen/storyline.md](themen/storyline.md) | Aufbau und Spannung |
+| [themen/einstellungen.md](themen/einstellungen.md) | Kamera, Blickwinkel, Bildaufbau |
 | [themen/schnitt.md](themen/schnitt.md) | Rhythmus und Schnitt |
 | [themen/ton-musik.md](themen/ton-musik.md) | Musik, Sounds, Stimme |
 | [checkliste.md](checkliste.md) | Kurzcheck vor jedem Storyboard |
