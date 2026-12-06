@@ -6,3 +6,5 @@
 - **[gehört]** Trittsteine: Wege und Übergänge mitfilmen, damit niemand den Faden verliert. ([Quelle](../quellen/youtube-storytelling-amplify-views.md))
 - **[gehört]** Spannung = ungewisser Ausgang + Einsatz; die eigene Botschaft direkt nach der Auflösung. ([Quelle](../quellen/youtube-storytelling-amplify-views.md))
 - **[gehört]** Offene Frage statt Auflösung: Ein Vorabend-Reel, das das Ergebnis bewusst offen lässt, lädt zum Folgen ein. ([Quelle](../quellen/reel-maike-lea-valencia-vorabend.md))
+- **[gehört]** Zwei Fäden, die zusammenlaufen: zwei Ursprungsgeschichten im selben Jahr, der Zusammenlauf kommt erst spät. ([Quelle](../quellen/reel-rillo-coros-satisfy.md))
+- **[gehört]** Erwartung aufbauen ("auf dem Papier normal"), dann brechen ("aber ..."). ([Quelle](../quellen/reel-rillo-coros-satisfy.md))

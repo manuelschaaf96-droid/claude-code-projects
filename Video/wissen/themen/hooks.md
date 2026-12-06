@@ -5,3 +5,4 @@
 - **[Basis]** Bild, Text und Ton sagen dasselbe Versprechen; Text kurz genug zum Mitlesen.
 - **[gehört]** Hook über einen Termin mit offenem Ausgang: Startnummer zeigen, "morgen ist es soweit". ([Quelle](../quellen/reel-maike-lea-valencia-vorabend.md))
 - **[gehört]** Gegenstand als Schild vor das Gesicht halten, mit Titel darauf, dann senken: Gesicht erscheint als erste Überraschung. Zeitrahmen im Versprechen ("in 1 Tag"). ([Quelle](../quellen/reel-andrew-tattersall-learn-git.md))
+- **[gehört]** Paradox als Hook: "erfolgreich und trotzdem fast nie entstanden", dann sofort "Let me explain". ([Quelle](../quellen/reel-rillo-coros-satisfy.md))

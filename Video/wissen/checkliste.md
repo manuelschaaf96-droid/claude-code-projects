@@ -11,12 +11,14 @@ Vor dem Storyboard kurz durchgehen. Eine Zeile Antwort pro Punkt genügt.
 ## Ablauf
 - [ ] Trittsteine: Folgt jeder Schritt logisch auf den vorigen? Fehlen Wege, Ortswechsel, Vorbereitung?
 - [ ] Vorwärtsbewegung: Kommt in jeder Szene etwas Neues (Handlung, Gefühl, Problem)?
+- [ ] Gibt es zwei Fäden (z. B. Person und Ort), die später zusammenlaufen? (Quelle: reel-rillo-coros-satisfy)
 - [ ] Zeigen statt erzählen: Wo ersetzen wir Text oder Erklärung durch Bild?
 - [ ] Botschaft, falls vorhanden: direkt nach dem Höhepunkt
 
 ## Kürzen
 - [ ] Streichen-Test: Funktioniert das Video ohne diese Szene? Dann raus.
 - [ ] Nichts doppelt gesagt oder gezeigt
+- [ ] Zu jedem Satz ein passendes Bild (Karte, Detail, Zitat, Zahl)?
 
 ## Material
 - [ ] Reichen Einstieg, ehrliche Reaktion und Abschluss? Sonst nachdrehen.
