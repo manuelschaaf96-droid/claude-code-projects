@@ -30,3 +30,5 @@ projects/*/refs/
 projects/*/exports/
 projects/*/work/
 projects/*/.media/
+
+__pycache__/

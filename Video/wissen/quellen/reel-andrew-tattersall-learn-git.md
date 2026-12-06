@@ -4,6 +4,7 @@
 - **Von:** andrewcodesmith (Andrew Tattersall), 42 s, bewirbt das Tool Manus
 - **Gesehen am:** 2026-12-06
 - **Format:** ca. 14 Szenen in 42 s, Untertitel klein und mittig, Sticker und Handschrift-Grafiken
+- **Tonmessung (2026-12-06, tools/audio_analyse.py):** -14,6 LUFS, Dynamik 3,4 LU, keine Stille, kein Musikstopp. Gleichmäßiger Pegel über die ganzen 42 s. Musik und Klang nicht beurteilt.
 - **Was Manuel daran gefällt:** wie durch verschiedene Schnitte, Einstellungen und Bildbereiche ein interessanter Blickwinkel entsteht
 
 ## Erkenntnisse

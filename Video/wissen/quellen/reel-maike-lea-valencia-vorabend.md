@@ -4,6 +4,7 @@
 - **Von:** princessmaikelea, Werbung für Coros
 - **Gesehen am:** 2026-12-06
 - **Format:** 59 s, ca. 27 Schnitte (ca. 2 s pro Einstellung), Wort-für-Wort-Untertitel
+- **Tonmessung (2026-12-06, tools/audio_analyse.py):** -14,1 LUFS, Dynamik 2,2 LU, keine Stille, kein Musikstopp. Lautstärke schwankt gleichmäßig (Sprache über durchgehendem Bett). Musik und Klang nicht beurteilt.
 - **Was Manuel daran gefällt:** der offene Ausgang und die Pointe am Ende
 
 ## Erkenntnisse
