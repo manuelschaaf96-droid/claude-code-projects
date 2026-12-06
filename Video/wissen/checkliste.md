@@ -18,6 +18,7 @@ Vor dem Storyboard kurz durchgehen. Eine Zeile Antwort pro Punkt genügt.
 ## Kürzen
 - [ ] Streichen-Test: Funktioniert das Video ohne diese Szene? Dann raus.
 - [ ] Nichts doppelt gesagt oder gezeigt
+- [ ] Musikreel: Tempo des Songs bestimmen und Schnittabstand darauf legen (z. B. 95 BPM = 0,63 s); in Musikpausen länger halten. (Quelle: reel-joshdiaz-perfect-day)
 - [ ] Ruhiger Rhythmus: Darf eine Szene länger stehen (ca. 4 s), wenn sie einen Gedanken trägt?
 - [ ] Zu jedem Satz ein passendes Bild (Karte, Detail, Zitat, Zahl)?
 

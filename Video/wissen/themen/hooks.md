@@ -8,3 +8,4 @@
 - **[gehört]** Paradox als Hook: "erfolgreich und trotzdem fast nie entstanden", dann sofort "Let me explain". ([Quelle](../quellen/reel-rillo-coros-satisfy.md))
 - **[gehört]** Unbeliebte Meinung mit Augenzwinkern als erster Satz ("Ich will kein Arsch sein, aber ..."), dazu ein auffälliges Bild (Draufsicht, Figur liegt zwischen Schuhen). ([Quelle](../quellen/reel-cinemagravy-shoes-off.md))
 - **[gehört]** Listen-Hook mit Zahl und Nutzen: "Diese drei Orte solltet ihr euch merken, wenn ihr ... sucht." Zeitnah ("dieses Wochenende") und saisonal (Weihnachtsgeschenke). ([Quelle](../quellen/reel-kasselkultur-geschenktipps.md))
+- **[gehört]** Titel im ersten Bild (dicke gelbe Schrift "THE PERFECT DAY") plus Blick in die Kamera mit Fischauge. ([Quelle](../quellen/reel-joshdiaz-perfect-day.md))
