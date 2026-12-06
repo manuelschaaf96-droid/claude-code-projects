@@ -7,7 +7,7 @@
 - **Target length:** 20–25 s
 - **Verbreitung:** Upload in eine neue WhatsApp-Gruppe (hochkant, klein halten). Info steht zusätzlich als Text in der Gruppe.
 - **References:** [Josh Diaz "Perfect Day"](../../wissen/quellen/reel-joshdiaz-perfect-day.md) (ein Objekt pro Schnitt), [Maike Lea Valencia](../../wissen/quellen/reel-maike-lea-valencia-vorabend.md) (offener Ausgang, Pointe am Ende), [Cinemagravy](../../wissen/quellen/reel-cinemagravy-shoes-off.md) (Alltagsdilemma, Pointe im letzten Satz)
-- **Platzhalter:** `[UHRZEIT]`, `[ORT/ADRESSE]`, `[ZUSAGE BIS]` — noch von Manuel zu klären
+- **Angaben:** 18:30 Uhr, Goethestraße 16; Zusagefrist noch offen (`[ZUSAGE BIS]`)
 
 ## Idee in einem Satz
 
@@ -21,7 +21,7 @@ Du tust so, als hättest du „noch nichts für Silvester“, zählst, was fehlt
 
 ## Look und Regeln für alle Szenen
 
-- **Format:** 9:16 hochkant, Handy fest (Stativ oder angelehnt), 4K oder 1080p, 30 fps.
+- **Format:** 9:16 hochkant, Handy angelehnt (z. B. an Bücher oder Glas; Wackeln vermeiden, Kamera vorher mit Taste/Timer starten), 4K oder 1080p, 30 fps.
 - **Licht:** Tageslicht seitlich vom Fenster oder warme Lampe. Kein Deckenlicht von oben, kein Mischlicht.
 - **Farbwelt:** warm und gemütlich; Silvester-Akzente (Gold/Silber) nur sparsam, z. B. ein Glas, eine Lichterkette.
 - **Schnitt:** ruhig, harte Schnitte, keine Effekte. Pro Szene ein Objekt und eine Aktion.
@@ -76,8 +76,8 @@ Du tust so, als hättest du „noch nichts für Silvester“, zählst, was fehlt
 - **Aktion:** Kamera fest, du trittst ins Bild, hebst das Glas in Richtung Kamera (Prost).
 - **Text (erscheint nach 1 s, bleibt bis Ende, mind. 3 s lesbar):**
   - Zeile 1: **DU! 31.12.**
-  - Zeile 2: ab [UHRZEIT] Uhr
-  - Zeile 3: bei [ORT/ADRESSE]
+  - Zeile 2: ab 18:30 Uhr
+  - Zeile 3: bei Goethestraße 16
 - **Ton:** Glasklang, leises Lachen oder Musik-Akzent.
 - **Dreh-Tipp:** 8 Sekunden aufnehmen, damit Platz zum Schneiden bleibt. Text liegt auf ruhigem Hintergrund (keine hellen Lichter hinter der Schrift).
 
@@ -104,7 +104,7 @@ Schnittlänge im Schnitt: ca. 2,5–3 s pro Szene, ruhig. Das Schlussbild darf l
 ## Nachricht in der Gruppe (Entwurf)
 
 > Silvester bei uns! 🥂
-> 31.12., ab [UHRZEIT] Uhr, [ORT/ADRESSE]
+> 31.12., ab 18:30 Uhr, Goethestraße 16
 > Bitte gebt mir bis [ZUSAGE BIS] Bescheid, ob ihr kommt. Bringt gern etwas zu trinken mit. 🎆
 
 ## Drehplan (ca. 60–90 Minuten)
@@ -125,9 +125,8 @@ Schnittlänge im Schnitt: ca. 2,5–3 s pro Szene, ruhig. Das Schlussbild darf l
 
 ## Offen (bitte klären)
 
-- Uhrzeit, Ort/Adresse, Zusagefrist
+- Zusagefrist
 - Besonderes (Motto, Dresscode, Essen, Feuerwerk)? Kann als Zusatzzeile in Szene 7.
-- Hast du das Handy-Stativ oder lehnst du es an? (Wichtig für Szenen 1, 5, 6.)
 
 ## Feedback log
 
