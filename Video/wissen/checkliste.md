@@ -17,6 +17,9 @@ Vor dem Storyboard kurz durchgehen. Eine Zeile Antwort pro Punkt genügt.
 
 - [ ] Zoom in den Moment: Ort, Handlung, Gedanke, Gefühl am Körper, Dialog; nichts nur zusammengefasst?
 
+- [ ] Kann der Zuschauer etwas vorhersagen, und löst das Ende es anders, aber logisch auf?
+- [ ] Öffnet sich nach jeder Auflösung sofort die nächste Frage (bei längeren Videos)?
+
 ## Kürzen
 - [ ] Streichen-Test: Funktioniert das Video ohne diese Szene? Dann raus.
 - [ ] Nichts doppelt gesagt oder gezeigt
