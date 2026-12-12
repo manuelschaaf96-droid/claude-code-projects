@@ -19,6 +19,7 @@ Vor dem Storyboard kurz durchgehen. Eine Zeile Antwort pro Punkt genügt.
 
 - [ ] Kann der Zuschauer etwas vorhersagen, und löst das Ende es anders, aber logisch auf?
 - [ ] Öffnet sich nach jeder Auflösung sofort die nächste Frage (bei längeren Videos)?
+- [ ] Erstes Bild: Fällt es durch Bewegung, Farbe oder Perspektive auf, und interessiert die Frage die Zielperson wirklich? (Quelle: kallaway-dopamine-leiter)
 
 ## Kürzen
 - [ ] Streichen-Test: Funktioniert das Video ohne diese Szene? Dann raus.

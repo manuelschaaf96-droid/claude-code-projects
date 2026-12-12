@@ -15,3 +15,4 @@
 - **[gehört]** In den Moment hineinzoomen statt zusammenfassen: Ort nennen (ohne Details), Handlungen (Verben), rohe Gedanken, Gefühle am Körper zeigen, Dialog in den genauen Worten (kurz, knackig). ([Quelle](../quellen/youtube-storytelling-fuenf-techniken.md))
 - **[gehört]** Pointe über direkte Rede: der entscheidende Satz einer anderen Person (oder von dir) trägt die Wendung. ([Quelle](../quellen/youtube-storytelling-fuenf-techniken.md))
 - **[gehört]** Vierer-Schleife: Stakes (Figur, Risiko, Dringlichkeit), Big Question (konkret genug zum Raten), Head Fake (überraschend, aber im Nachhinein logisch), Re-Hook (nächste Frage im selben Atemzug). ([Quelle](../quellen/youtube-kallaway-addiction-loop.md))
+- **[gehört]** Sechs-Stufen-Leiter: auffallen, Frage wecken, raten lassen, unerwartet auflösen, sympathisch sein, verlässlich Wert liefern. Die ersten vier gelten fürs einzelne Video. ([Quelle](../quellen/youtube-kallaway-dopamine-leiter.md))
