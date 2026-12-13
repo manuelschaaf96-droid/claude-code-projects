@@ -4,7 +4,7 @@
 - **Status:** rough cut
 - **Goal / one-liner:** Was drückt dir seinen Stempel auf?
 - **Target length:** ca. 17 s
-- **Music / audio:** Vorschau ohne Ton; ruhige Musik beim Posten in Instagram
+- **Music / audio:** v2: selbst erzeugte ruhige Fläche (work/music.py, -16 LUFS); Alternative: IG-Song beim Posten
 - **Caption (post text):** offen (Ausstellung und Künstlernamen nennen)
 
 ## Shot list / cut list
@@ -20,3 +20,4 @@
 Ende: offen, auf den Passfotos stehen bleiben.
 
 ## Feedback log
+- v2 (2026-12-13): Manuel wünscht ruhige Musik, unterlegt.
