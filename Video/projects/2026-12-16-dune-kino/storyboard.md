@@ -52,3 +52,4 @@ Ehrlich, ohne Gag erzwingen. Wenn dir etwas Lustiges einfällt, nimm es mit. Son
 - Schnitt v4 (2026-12-16), 25,5 s: Anfang endet bei 2.80 (vor dem erneuten Mundöffnen), Ende nach "Zu viele Würmer" mit ganzem Lachen (IMG_3338 9.9–18.65).
 - Schnitt v5 (2026-12-16), 25,6 s: neuer Anfang aus IMG_3357, erster Take (1.02–3.92), gewählt wegen Lächeln und steigender Stimme am Frageende. Rest wie v4.
 - Manuel gefällt der alte Anfang besser: zurück auf v4 (aktuelle Fassung).
+- v6 (2026-12-16): v4 plus weiße Untertitel bei den Sprechszenen (work/caps.sh). Version ohne Untertitel bleibt v4.
