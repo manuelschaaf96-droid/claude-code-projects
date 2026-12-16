@@ -40,3 +40,10 @@ Ehrlich, ohne Gag erzwingen. Wenn dir etwas Lustiges einfällt, nimm es mit. Son
 ## Feedback log
 
 - v1 (2026-12-15): zu glatt, "wirkt KI". → v2 im Neistat-Stil.
+- Schnitt v1 (2026-12-16), 29,5 s, ohne Schrift, nur Originalton. Skript: work/render.sh
+  1. IMG_3353 0.0–3.1 Frage "Dune Teil 3. Wie war der Film?"
+  2. Montage: 3330 Foyer 1,5 s, 3327 Carlos kommt 2,3 s, 3326 Theke 1,2 s, 3331 Popcorn 1,6 s, 3332 Saal 2,1 s mit Abblende
+  3. IMG_3338 0.0–2.1 und 3.95–7.1 Urteil Manuel ("form over substance")
+  4. IMG_3338 9.9–17.15 Carlos, Plot in einem Satz, "Zu viele Würmer"
+  5. IMG_3353 17.95–23.15 Schluss "Besser als Avengers"
+  Nicht verwendet: 3335, 3336 (Leinwand), 3329.
