@@ -50,3 +50,4 @@ Ehrlich, ohne Gag erzwingen. Wenn dir etwas Lustiges einfällt, nimm es mit. Son
 - Schnitt v2 (2026-12-16), 31 s: Manuels Lachen nach "Zu viele Würmer" 1,5 s länger (IMG_3338 9.9–18.65), dann Schnitt zum Schluss-Selfie.
 - Schnitt v3 (2026-12-16), 24 s: Reel endet bei "Zu viele Würmer" (IMG_3338 9.9–17.15), Schluss-Selfie entfernt.
 - Schnitt v4 (2026-12-16), 25,5 s: Anfang endet bei 2.80 (vor dem erneuten Mundöffnen), Ende nach "Zu viele Würmer" mit ganzem Lachen (IMG_3338 9.9–18.65).
+- Schnitt v5 (2026-12-16), 25,6 s: neuer Anfang aus IMG_3357, erster Take (1.02–3.92), gewählt wegen Lächeln und steigender Stimme am Frageende. Rest wie v4.
