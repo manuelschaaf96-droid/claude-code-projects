@@ -49,3 +49,4 @@ Ehrlich, ohne Gag erzwingen. Wenn dir etwas Lustiges einfällt, nimm es mit. Son
   Nicht verwendet: 3335, 3336 (Leinwand), 3329.
 - Schnitt v2 (2026-12-16), 31 s: Manuels Lachen nach "Zu viele Würmer" 1,5 s länger (IMG_3338 9.9–18.65), dann Schnitt zum Schluss-Selfie.
 - Schnitt v3 (2026-12-16), 24 s: Reel endet bei "Zu viele Würmer" (IMG_3338 9.9–17.15), Schluss-Selfie entfernt.
+- Schnitt v4 (2026-12-16), 25,5 s: Anfang endet bei 2.80 (vor dem erneuten Mundöffnen), Ende nach "Zu viele Würmer" mit ganzem Lachen (IMG_3338 9.9–18.65).
